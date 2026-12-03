@@ -197,7 +197,7 @@ Automation
 
 Я всегда открыт к новым предложениям, совместной разработке и интересным проектам.
 TELEGRAM : @Gedrain
-MAIL : gedrain@notfoundvpn.space
+MAIL : white-rabbit@iznanka.tech
 
 ```text
 ╔══════════════════════════════════════════════════════════════╗
