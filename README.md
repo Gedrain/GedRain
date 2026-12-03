@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/gedrain-poster.png">
-  <img src="./assets/gedrain-iznanka.gif" alt="GedRain. Красный портрет в стиле НИИ Изнанка" width="1000">
-</picture>
+![GedRain и Лилит Кернел в Club Noir](assets/lilith-kernel.webp)
 
 Привет, я **Николай**, в сети **GedRain**. Пишу код с 14 лет. Люблю Linux, игры и чужие исходники, в которых можно залипнуть на весь вечер.
 
