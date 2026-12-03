@@ -1,4 +1,4 @@
-![GedRain и Лилит Кернел в Club Noir](assets/lilith-kernel.webp)
+![GedRain. Портрет Лилит в красных тонах](assets/gedrain-crimson.webp)
 
 Привет, я **Николай**, в сети **GedRain**. Пишу код с 14 лет. Люблю Linux, игры и чужие исходники, в которых можно залипнуть на весь вечер.
 
