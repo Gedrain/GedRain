@@ -29,9 +29,31 @@ In 2024, I worked at AiLabs, a studio specializing in artificial intelligence an
 ## Contact
 
 ```sql
-SELECT channel, address
-FROM contacts
-WHERE profile = 'GedRain';
+WITH contacts(channel, address) AS (
+  VALUES ('Email',    'white-rabbit@iznanka.tech'),
+         ('Telegram', 'https://t.me/Gedrain'),
+         ('Discord',  'gedrain')
+)
+SELECT address FROM contacts WHERE channel = 'Email';
 ```
 
 For project inquiries or collaboration proposals, contact me by [email](mailto:white-rabbit@iznanka.tech) or [Telegram](https://t.me/Gedrain). My Discord username is `gedrain`.
+
+## The visitor register
+
+Someone has signed the register six times, each time under a different interest. Read the initials in arrival order.
+
+```sql
+WITH register(arrival, interest) AS (
+  VALUES (4, 'Localization'), (1, 'Final Fantasy XIV'),
+         (6, 'Web applications'), (3, 'Linux'),
+         (2, 'Open source'), (5, 'Operating costs')
+)
+SELECT 1 AS fragment, lower(group_concat(initial, '')) AS word
+FROM (
+  SELECT substr(interest, 1, 1) AS initial
+  FROM register ORDER BY arrival
+);
+```
+
+Run each query in an empty SQLite database. Collect one row from this register and one each from [Iznanka](https://github.com/Gedrain/Iznanka-Releases#the-export-receipt), [CICADAMATA](https://github.com/Gedrain/CICADAMATA-RU#the-terminal-glossary), [NekoCore](https://github.com/Gedrain/NekoCore#the-recovered-thread), and [elkollege](https://github.com/Gedrain/elkollege#the-way-back). Sort the five words by fragment number, join them with hyphens, and open `archive/<five-words>.md` in this repository.
