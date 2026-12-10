@@ -1,23 +1,31 @@
 ![The Empress and Lilith flank the SQL query “SELECT * FROM alter_egos;” on the GedRain profile banner.](assets/gedrain-alter-egos.png)
 
-# Nikolay (GedRain)
+<p><a name="nikolay-gedrain"></a><strong>Nikolay (GedRain)</strong> · Backend services and game tools<br>
+  <a href="#selected-projects">Projects</a> · <a href="#contact">Contact</a> · <a href="#the-visitor-register">Visitor register</a></p>
 
-I develop backend services, communication software, and tools for games. My work includes a plugin that exports Final Fantasy XIV characters to Blender and the client and server software for NOTFOUND VPN. I began programming at age 14 and have a particular interest in Linux and open-source software.
+<h1><img src="assets/refraction-title.png" width="100%" alt="Refraction"></h1>
 
-<h2 align="center">ALTER EGOS / PORTRAIT STUDIES</h2>
+<p><strong><samp>ALTER EGOS / PORTRAIT STUDIES</samp></strong></p>
 
-<p align="center">
-  <img src="assets/portrait-silver.webp" width="49%" alt="Lilith in three-quarter view, with silver-rimmed ears and black filigree on her cheeks.">
-  <img src="assets/portrait-crimson.webp" width="49%" alt="The Empress looking into the lens through red glasses, crowned with roses and thorns.">
-  <br>
-  <sub><strong>01 / SILVER</strong> &nbsp;·&nbsp; <strong>02 / CRIMSON</strong></sub>
-</p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/portrait-silver.webp" width="100%" alt="Lilith turns over one shoulder. A strip of silver from the glass catches her hair and the black filigree on her cheek."><br>
+      <strong>01 / SILVER</strong><br><em>Lilith</em>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/portrait-crimson.webp" width="100%" alt="The Empress lifts a gloved hand to her round red glasses. A ruby pool of light falls below the lens, beneath her crown of roses and thorns."><br>
+      <strong>02 / CRIMSON</strong><br><em>The Empress</em>
+    </td>
+  </tr>
+</table>
 
-<p align="center">
-  <img src="assets/portrait-alter-egos.webp" width="100%" alt="The Empress and Lilith stand nearly back to back in profile, sharing ruby and silver light.">
-  <br>
-  <sub><strong>03 / ALTER EGOS</strong></sub>
-</p>
+![The Empress and Lilith turn away from one another on opposite sides of a single pane of glass. Their fingertips meet where the ruby and silver light cross.](assets/portrait-alter-egos.webp)
+
+<details>
+  <summary><strong>03 / ALTER EGOS</strong> · View detail</summary>
+  <p align="center"><img src="assets/refraction-contact-detail.webp" width="536" alt="Detail of the same photograph. A dark glove and Lilith’s bare fingertip line up on opposite sides of the beveled glass."></p>
+</details>
 
 ## Selected projects
 
@@ -29,9 +37,16 @@ I develop backend services, communication software, and tools for games. My work
 
 I use Python and Go for backend development and automation, PostgreSQL for data storage, and Docker for deployment. I build web applications with JavaScript and TypeScript and Android interfaces with Kotlin and Jetpack Compose. My game development work includes C++, Godot, and GDScript.
 
+<details>
+  <summary>Background and earlier work</summary>
+
+I develop backend services, communication software, and tools for games. My work includes a plugin that exports Final Fantasy XIV characters to Blender and the client and server software for NOTFOUND VPN. I began programming at age 14 and have a particular interest in Linux and open-source software.
+
 NOTFOUND VPN grew out of networking experiments within PIXELchat and expanded to four servers in its first week. I developed the server and client software, managed subscriptions, and provided user support. After the service closed, I documented its history and operating costs. [Read the project retrospective](https://iznanka.tech/).
 
 In 2024, I worked at AiLabs, a studio specializing in artificial intelligence and digital art. I also volunteer in the Moscow region and serve as an ambassador for the Professionalitet vocational education program.
+
+</details>
 
 ## Contact
 
