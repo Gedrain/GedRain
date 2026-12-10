@@ -1,30 +1,31 @@
-![GedRain — слева черноволосая Императрица, справа Лилит в венце из алых роз. Между ними надпись SELECT * FROM alter_egos;](assets/gedrain-alter-egos.png)
+![The Empress and Lilith flank the SQL query “SELECT * FROM alter_egos;” on the GedRain profile banner.](assets/gedrain-alter-egos.png)
 
-Привет, я **Николай**, в сети **GedRain**. Пишу код с 14 лет. Люблю Linux, игры и чужие исходники, в которых можно залипнуть на весь вечер.
+# Nikolay (GedRain)
 
-К своему плагину для Final Fantasy XIV я однажды добавил возможность забрать персонажа из игры в Blender вместе с одеждой и оружием. А история с VPN началась вообще в мессенджере. Такие повороты мне в разработке и нравятся.
+I develop backend services, communication software, and tools for games. My work includes a plugin that exports Final Fantasy XIV characters to Blender and the client and server software for NOTFOUND VPN. I began programming at age 14 and have a particular interest in Linux and open-source software.
 
-## Мои проекты
+## Selected projects
 
-**[Iznanka для Final Fantasy XIV](https://github.com/Gedrain/Iznanka-Releases)**  
-Собрал в одном окне настройки ротаций, перевод чата и экспорт через Meddle. Теперь выбираю персонажа прямо в игре, сохраняю модель и открываю её в Blender. Плагин можно поставить по одной ссылке в Dalamud.
+### [Iznanka for Final Fantasy XIV](https://github.com/Gedrain/Iznanka-Releases)
 
-**[CICADAMATA на русском](https://github.com/Gedrain/CICADAMATA-RU)**  
-Мы в NOTFOUNDVPN перевели игру на русский. Мне хотелось, чтобы между «хочу поиграть» и самой игрой было поменьше возни с файлами. Поэтому в релизах лежат готовые установщики для Windows, Linux и Steam Deck, а в исходниках можно посмотреть даже глоссарий перевода.
+Iznanka combines combat rotation settings, chat translation, and character export in a single Dalamud plugin. Its Meddle integration lets users select a character in the game and export the model, including its clothing and weapons, to Blender.
 
-**[NekoCore](https://github.com/Gedrain/NekoCore)**  
-Здесь я экспериментирую с платформой для общения, которую можно установить как веб-приложение. До неё были PIXELchat и Nekochat. В одном я разбирался с серверной архитектурой, в другом пробовал разные способы устроить сам клиент.
+### [CICADAMATA Russian localization](https://github.com/Gedrain/CICADAMATA-RU)
 
-## Как появилась Изнанка
+I worked with the NOTFOUNDVPN team on the Russian translation of CICADAMATA. The project includes a translation glossary and installers for Windows, Linux, and Steam Deck.
 
-Первые эксперименты с VPN мы начали ещё в PIXELchat. Через неделю у нас было четыре сервера. Потом у проекта появилось имя **NOTFOUND VPN**, а со временем и целая команда. Я писал серверную и клиентскую части, занимался подписками и сам отвечал в поддержке.
+### [NekoCore](https://github.com/Gedrain/NekoCore)
 
-Сервис пришлось закрыть. На сайте я оставил письмо о том, сколько на самом деле стоило его поддерживать, и историю с самых первых тестов. [Прочитать письмо на iznanka.tech](https://iznanka.tech/)
+NekoCore is a prototype communication platform that users can install as a web application. It builds on my earlier work on PIXELchat and Nekochat, where I explored server architecture and client design.
 
-## Ещё немного обо мне
+## Technical background
 
-Серверную часть и автоматизацию пишу на Python и Go, работаю с PostgreSQL и Docker. Для веба использую JavaScript и TypeScript, для Android беру Kotlin и Jetpack Compose. С играми у меня связаны C++, Godot и GDScript.
+I use Python and Go for backend development and automation, PostgreSQL for data storage, and Docker for deployment. I build web applications with JavaScript and TypeScript and Android interfaces with Kotlin and Jetpack Compose. My game development work includes C++, Godot, and GDScript.
 
-В 2024 году я работал в **AiLabs**, студии искусственного интеллекта и цифрового искусства. А ещё я волонтёр в Московской области и амбассадор «Профессионалитета».
+NOTFOUND VPN grew out of networking experiments within PIXELchat and expanded to four servers in its first week. I developed the server and client software, managed subscriptions, and provided user support. After the service closed, I documented its history and operating costs. [Read the project retrospective](https://iznanka.tech/).
 
-Хочешь что-нибудь сделать вместе или просто спросить про один из проектов? Пиши в [Telegram](https://t.me/Gedrain) или [на почту](mailto:white-rabbit@iznanka.tech).
+In 2024, I worked at AiLabs, a studio specializing in artificial intelligence and digital art. I also volunteer in the Moscow region and serve as an ambassador for the Professionalitet vocational education program.
+
+## Contact
+
+For project inquiries or collaboration proposals, contact me by [email](mailto:white-rabbit@iznanka.tech) or [Telegram](https://t.me/Gedrain). My Discord username is `gedrain`.
