@@ -4,19 +4,26 @@
 
 I develop backend services, communication software, and tools for games. My work includes a plugin that exports Final Fantasy XIV characters to Blender and the client and server software for NOTFOUND VPN. I began programming at age 14 and have a particular interest in Linux and open-source software.
 
+<h2 align="center">ALTER EGOS / PORTRAIT STUDIES</h2>
+
+<p align="center">
+  <img src="assets/portrait-silver.webp" width="49%" alt="Lilith in three-quarter view, with silver-rimmed ears and black filigree on her cheeks.">
+  <img src="assets/portrait-crimson.webp" width="49%" alt="The Empress looking into the lens through red glasses, crowned with roses and thorns.">
+  <br>
+  <sub><strong>01 / SILVER</strong> &nbsp;·&nbsp; <strong>02 / CRIMSON</strong></sub>
+</p>
+
+<p align="center">
+  <img src="assets/portrait-alter-egos.webp" width="100%" alt="The Empress and Lilith stand nearly back to back in profile, sharing ruby and silver light.">
+  <br>
+  <sub><strong>03 / ALTER EGOS</strong></sub>
+</p>
+
 ## Selected projects
 
-### [Iznanka for Final Fantasy XIV](https://github.com/Gedrain/Iznanka-Releases)
-
-Iznanka combines combat rotation settings, chat translation, and character export in a single Dalamud plugin. Its Meddle integration lets users select a character in the game and export the model, including its clothing and weapons, to Blender.
-
-### [CICADAMATA Russian localization](https://github.com/Gedrain/CICADAMATA-RU)
-
-I worked with the NOTFOUNDVPN team on the Russian translation of CICADAMATA. The project includes a translation glossary and installers for Windows, Linux, and Steam Deck.
-
-### [NekoCore](https://github.com/Gedrain/NekoCore)
-
-NekoCore is a prototype communication platform that users can install as a web application. It builds on my earlier work on PIXELchat and Nekochat, where I explored server architecture and client design.
+- [**Iznanka for Final Fantasy XIV**](https://github.com/Gedrain/Iznanka-Releases) — a Dalamud plugin with combat rotation settings, chat translation, and character export to Blender via Meddle.
+- [**CICADAMATA Russian localization**](https://github.com/Gedrain/CICADAMATA-RU) — a translation made with the NOTFOUNDVPN team, with a glossary and installers for Windows, Linux, and Steam Deck.
+- [**NekoCore**](https://github.com/Gedrain/NekoCore) — an installable communication web app prototype that builds on PIXELchat and Nekochat.
 
 ## Technical background
 
@@ -28,16 +35,7 @@ In 2024, I worked at AiLabs, a studio specializing in artificial intelligence an
 
 ## Contact
 
-```sql
-WITH contacts(channel, address) AS (
-  VALUES ('Email',    'white-rabbit@iznanka.tech'),
-         ('Telegram', 'https://t.me/Gedrain'),
-         ('Discord',  'gedrain')
-)
-SELECT address FROM contacts WHERE channel = 'Email';
-```
-
-For project inquiries or collaboration proposals, contact me by [email](mailto:white-rabbit@iznanka.tech) or [Telegram](https://t.me/Gedrain). My Discord username is `gedrain`.
+For project inquiries or collaboration proposals, contact me by [white-rabbit@iznanka.tech](mailto:white-rabbit@iznanka.tech) or [Telegram](https://t.me/Gedrain). My Discord username is `gedrain`.
 
 ## The visitor register
 
