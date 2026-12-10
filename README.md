@@ -3,28 +3,40 @@
 <p><a name="nikolay-gedrain"></a><strong>Nikolay (GedRain)</strong> · Backend services and game tools<br>
   <a href="#selected-projects">Projects</a> · <a href="#contact">Contact</a> · <a href="#the-visitor-register">Visitor register</a></p>
 
-<h1><img src="assets/refraction-title.png" width="100%" alt="Refraction"></h1>
+<h1><picture>
+  <source media="(max-width: 700px)" srcset="assets/gedrain-db-title-mobile.png">
+  <img src="assets/gedrain-db-title.png" width="100%" alt="gedrain.db — the SQLite profile catalogue">
+</picture></h1>
 
-<p><strong><samp>ALTER EGOS / PORTRAIT STUDIES</samp></strong></p>
+A SQLite catalogue of my characters, projects, and contact channels. [Download gedrain.db](assets/gedrain.db?raw=true) · [Read the schema and data](assets/gedrain.sql)
+
+<h2><em>Refraction</em> <sub><samp> / PORTRAIT STUDIES</samp></sub></h2>
+
+```sql
+SELECT plate, study, subject
+FROM gallery
+WHERE plate < 3
+ORDER BY plate;
+```
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <img src="assets/portrait-silver.webp" width="100%" alt="Lilith turns over one shoulder. A strip of silver from the glass catches her hair and the black filigree on her cheek."><br>
-      <strong>01 / SILVER</strong><br><em>Lilith</em>
+      <img src="assets/portrait-crimson.webp" width="100%" alt="Lilith lifts a gloved hand to her round red glasses. A ruby pool of light falls below the lens, beneath her crown of roses and thorns."><br>
+      <strong><samp>01 / CRIMSON</samp></strong><br><em>Lilith</em>
     </td>
     <td width="50%" valign="top">
-      <img src="assets/portrait-crimson.webp" width="100%" alt="The Empress lifts a gloved hand to her round red glasses. A ruby pool of light falls below the lens, beneath her crown of roses and thorns."><br>
-      <strong>02 / CRIMSON</strong><br><em>The Empress</em>
+      <img src="assets/portrait-silver.webp" width="100%" alt="The Empress turns over one shoulder. A strip of silver from the glass catches her hair and the black filigree on her cheek."><br>
+      <strong><samp>02 / SILVER</samp></strong><br><em>The Empress</em>
     </td>
   </tr>
 </table>
 
-![The Empress and Lilith turn away from one another on opposite sides of a single pane of glass. Their fingertips meet where the ruby and silver light cross.](assets/portrait-alter-egos.webp)
+![Lilith and the Empress turn away from one another on opposite sides of a single pane of glass. Their fingertips meet where the ruby and silver light cross.](assets/portrait-alter-egos.webp)
 
 <details>
-  <summary><strong>03 / ALTER EGOS</strong> · View detail</summary>
-  <p align="center"><img src="assets/refraction-contact-detail.webp" width="536" alt="Detail of the same photograph. A dark glove and Lilith’s bare fingertip line up on opposite sides of the beveled glass."></p>
+  <summary><strong><samp>03 / ALTER EGOS</samp></strong> · View detail</summary>
+  <p align="center"><img src="assets/refraction-contact-detail.webp" width="536" alt="Detail of the same photograph. Lilith’s gloved fingertip and the Empress’s bare fingertip line up on opposite sides of the beveled glass."></p>
 </details>
 
 ## Selected projects
@@ -32,6 +44,26 @@
 - [**Iznanka for Final Fantasy XIV**](https://github.com/Gedrain/Iznanka-Releases) — a Dalamud plugin with combat rotation settings, chat translation, and character export to Blender via Meddle.
 - [**CICADAMATA Russian localization**](https://github.com/Gedrain/CICADAMATA-RU) — a translation made with the NOTFOUNDVPN team, with a glossary and installers for Windows, Linux, and Steam Deck.
 - [**NekoCore**](https://github.com/Gedrain/NekoCore) — an installable communication web app prototype that builds on PIXELchat and Nekochat.
+
+<details>
+  <summary>Query projects and contacts</summary>
+
+Open the downloaded catalogue with `sqlite3 -readonly gedrain.db`.
+
+```sql
+-- Find the Blender project.
+SELECT name, url
+FROM projects
+WHERE description
+  LIKE '%Blender%';
+
+-- Look up a contact channel.
+SELECT address
+FROM contacts
+WHERE channel = 'Telegram';
+```
+
+</details>
 
 ## Technical background
 
