@@ -28,4 +28,10 @@ In 2024, I worked at AiLabs, a studio specializing in artificial intelligence an
 
 ## Contact
 
+```sql
+SELECT channel, address
+FROM contacts
+WHERE profile = 'GedRain';
+```
+
 For project inquiries or collaboration proposals, contact me by [email](mailto:white-rabbit@iznanka.tech) or [Telegram](https://t.me/Gedrain). My Discord username is `gedrain`.
