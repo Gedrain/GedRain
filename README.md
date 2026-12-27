@@ -1,4 +1,4 @@
-![GedRain — a black butterfly against a golden moon above the mountains](assets/black-butterfly.webp)
+![GedRain — a black butterfly against a full moon above the mountains](assets/black-butterfly.webp)
 
 I’m **GedRain**. I started coding at 14 and now build backend services, write automation scripts and make tools for games.
 
