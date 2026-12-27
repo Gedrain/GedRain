@@ -2,7 +2,7 @@
 
 <h1><picture>
   <source media="(max-width: 700px)" srcset="assets/gedrain-db-title-mobile.png">
-  <img src="assets/gedrain-db-title.png" width="100%" alt="gedrain.db — the SQLite profile catalogue">
+  <img src="assets/gedrain-db-title.png" width="100%" alt="gedrain.db — a black butterfly framed by film strips on the cover of my SQLite catalogue">
 </picture></h1>
 
 A SQLite catalogue of my characters, projects, and contact channels. [Download gedrain.db](assets/gedrain.db?raw=true) · [Read the schema and data](assets/gedrain.sql)
@@ -56,7 +56,15 @@ WHERE channel = 'Telegram';
 
 </details>
 
+## Visual projects
+
+**[December Square](https://iznanka.tech/)**  I built an interactive 3D New Year’s project set on Moscow’s Red Square. Explore 27 portraits, a group photo under the tree and a handwritten letter.
+
+**[Club Noir](https://noirclub.info/) (18+)**  I designed the website for a Final Fantasy XIV nightclub, from the brush lettering on the home page to the DJ and photographer profiles.
+
 ## Technical background
+
+I work as a video editor, artist and photographer. I use Blender and KOMPAS-3D for 3D modeling.
 
 I use Python and Go for backend development and automation, PostgreSQL for data storage, and Docker for deployment. I build web applications with JavaScript and TypeScript and Android interfaces with Kotlin and Jetpack Compose. My game development work includes C++, Godot, and GDScript.
 
@@ -65,7 +73,7 @@ I use Python and Go for backend development and automation, PostgreSQL for data 
 
 I develop backend services, communication software, and tools for games. My work includes a plugin that exports Final Fantasy XIV characters to Blender and the client and server software for NOTFOUND VPN. I began programming at age 14 and have a particular interest in Linux and open-source software.
 
-NOTFOUND VPN grew out of networking experiments within PIXELchat and expanded to four servers in its first week. I developed the server and client software, managed subscriptions, and provided user support. After the service closed, I documented its history and operating costs. [Read the project retrospective](https://iznanka.tech/).
+NOTFOUND VPN grew out of networking experiments within PIXELchat and expanded to four servers in its first week. I developed the server and client software, managed subscriptions, and provided user support. After the service closed, I documented its history and operating costs.
 
 In 2024, I worked at AiLabs, a studio specializing in artificial intelligence and digital art. I also volunteer in the Moscow region and serve as an ambassador for the Professionalitet vocational education program.
 

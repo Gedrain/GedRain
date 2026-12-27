@@ -1,8 +1,10 @@
-![GedRain — a white rabbit in mid-leap against a crimson sun](assets/white-rabbit.svg)
+![GedRain — a black butterfly against a golden moon above the mountains](assets/black-butterfly.webp)
 
-<a name="nikolay-gedrain"></a>I’m **Nikolay**. I started coding at 14. I build backend services, write automation scripts and make tools for games.
+I’m **GedRain**. I started coding at 14 and now build backend services, write automation scripts and make tools for games.
 
-**NOTFOUND VPN** grew out of my networking experiments with PIXELchat. I wrote the client and server, ran the infrastructure and handled support. After the service closed, I wrote about [what it cost to run](https://iznanka.tech/).
+I’m also a video editor, artist and photographer. I create 3D models in Blender and KOMPAS-3D.
+
+**NOTFOUND VPN** grew out of my networking experiments with PIXELchat. I wrote the client and server, ran the infrastructure and handled support until the service closed.
 
 ### Tech stack
 
@@ -15,7 +17,7 @@
 
 <samp>Games      </samp>C++, Godot, GDScript<br>
 <samp>Plugins    </samp>C#, .NET, Dalamud, ImGui, Meddle<br>
-<samp>3D         </samp>Blender, Three.js, WebGL<br>
+<samp>3D         </samp>Blender, KOMPAS-3D, Three.js, WebGL<br>
 <samp>Fonts      </samp>FontTools
 
 <samp>Scripts    </samp>PowerShell, POSIX shell<br>
@@ -24,6 +26,10 @@
 <samp>Linux      </samp>Omarchy, Arch Linux, Ubuntu, Fedora, SteamOS, Gentoo
 
 ### Selected projects
+
+**[December Square](https://iznanka.tech/)**  I built an interactive 3D New Year’s project set on Moscow’s Red Square. Explore 27 portraits, a group photo under the tree and a handwritten letter.
+
+**[Club Noir](https://noirclub.info/) (18+)**  I designed the website for a Final Fantasy XIV nightclub, from the brush lettering on the home page to the DJ and photographer profiles.
 
 **[Iznanka](https://github.com/Gedrain/Iznanka-Releases)**  My Dalamud plugin translates Final Fantasy XIV chat and uses Meddle to export characters to Blender. I built the interface in C# with ImGui.
 

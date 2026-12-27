@@ -58,7 +58,13 @@ INSERT INTO projects (id, name, description, url) VALUES
         'https://github.com/Gedrain/CICADAMATA-RU'),
     (3, 'NekoCore',
         'An installable communication web app prototype that builds on PIXELchat and Nekochat.',
-        'https://github.com/Gedrain/NekoCore');
+        'https://github.com/Gedrain/NekoCore'),
+    (4, 'December Square',
+        'A 3D New Year’s scene on Red Square with 27 interactive portraits, a group photograph and a handwritten letter.',
+        'https://iznanka.tech/'),
+    (5, 'Club Noir',
+        'Website design for a Final Fantasy XIV nightclub (18+), including the home page lettering and the DJ and photographer profiles.',
+        'https://noirclub.info/');
 
 INSERT INTO contacts (channel, address) VALUES
     ('Email', 'white-rabbit@iznanka.tech'),
